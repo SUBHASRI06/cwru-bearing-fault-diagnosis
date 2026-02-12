@@ -69,7 +69,7 @@ Fault-Detection-ML/
 
 ⚙️ Installation
 Clone Repository
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/SUBHASRI06/your-repository-name.git
 cd your-repository-name
 
 Create Virtual Environment
